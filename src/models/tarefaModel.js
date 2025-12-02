@@ -1,11 +1,6 @@
 import mongoose, { now } from "mongoose";
 
 const TarefaModel = new mongoose.Schema({
-    projetoId: {
-        type: mongoose.Schema.Types.ObjectId,
-        ref: 'ProjetoModel',
-        required: true
-    },
     responsavelId: {
         type: mongoose.Schema.Types.ObjectId,
         ref: 'UsuarioModel',

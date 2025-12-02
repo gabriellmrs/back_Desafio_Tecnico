@@ -11,6 +11,8 @@ const UsuarioSchema = new mongoose.Schema({
     },
     permissoes: { type: String, enum: ['admin','membro'], default: 'membro' },
     email: { type: String, required: true, unique: true },
+    telefone: {type: Number, required: true},
+    dataNascimento: {type: Date, required: true},
     senha: { type: String, required: true },
     isDelete: { type: Boolean, default: false }
 });
